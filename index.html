@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John & Terry's Spice of Life | Volcano Sauce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+    <!-- Lava Background -->
+    <div class="lava-bg">
+        <div class="lava-layer lava-1"></div>
+        <div class="lava-layer lava-2"></div>
+        <div class="lava-layer lava-3"></div>
+    </div>
+
+    <!-- Smoke Particles Container -->
+    <div id="smoke-container"></div>
+
+    <!-- Ember Particles -->
+    <div id="ember-container"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="images/logo.png" alt="John & Terry's Volcano Sauce">
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Our Story</a></li>
+                <li><a href="#sauces" class="nav-link">Hot Sauces</a></li>
+                <li><a href="#seasonings" class="nav-link">Seasonings</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-smoke"></div>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="images/logo.png" alt="John & Terry's Volcano Sauce" class="hero-logo">
+                <div class="logo-glow"></div>
+            </div>
+            <h1 class="hero-title">
+                <span class="fire-text">SPICE</span> OF <span class="fire-text">LIFE</span>
+            </h1>
+            <p class="hero-subtitle">Handcrafted Hot Sauces & Seasonings That Ignite Your Taste Buds</p>
+            <div class="hero-buttons">
+                <a href="#sauces" class="btn btn-primary">
+                    <span class="btn-text">Explore Sauces</span>
+                    <span class="btn-fire"></span>
+                </a>
+                <a href="#seasonings" class="btn btn-secondary">Shop Seasonings</a>
+            </div>
+        </div>
+        <div class="hero-lava-drip"></div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-lava-top"></div>
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">
+                        <span class="title-decoration"></span>
+                        Our Volcanic Story
+                        <span class="title-decoration"></span>
+                    </h2>
+                    <p class="about-description">
+                        Born from a passion for bold flavors and fiery heat, John & Terry's Volcano Sauce
+                        brings you handcrafted hot sauces and seasonings that erupt with taste. Each bottle
+                        is a carefully crafted explosion of flavor, made with premium ingredients and
+                        perfected recipes.
+                    </p>
+                    <p class="about-description">
+                        From mild warmth to volcanic intensity, our products are rated on the
+                        <strong>Volcanic Explosivity Index</strong> so you can find your perfect heat level.
+                        Whether you're a heat seeker or just starting your spice journey, we've got
+                        something to ignite your palate.
+                    </p>
+                    <div class="heat-scale">
+                        <h3>Volcanic Explosivity Index</h3>
+                        <div class="heat-meter">
+                            <div class="heat-level" data-level="1">1</div>
+                            <div class="heat-level" data-level="2">2</div>
+                            <div class="heat-level" data-level="3">3</div>
+                            <div class="heat-level" data-level="4">4</div>
+                            <div class="heat-level" data-level="5">5</div>
+                            <div class="heat-level" data-level="6">6</div>
+                            <div class="heat-level" data-level="7">7</div>
+                            <div class="heat-level" data-level="8">8</div>
+                        </div>
+                        <div class="heat-labels">
+                            <span>Mild</span>
+                            <span>Volcanic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="volcano-illustration">
+                        <div class="volcano-smoke"></div>
+                        <img src="images/logo.png" alt="John & Terry" class="founders-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hot Sauces Section -->
+    <section id="sauces" class="products-section sauces-section">
+        <div class="lava-divider"></div>
+        <div class="container">
+            <h2 class="section-title centered">
+                <span class="fire-icon">&#128293;</span>
+                Hot Sauces
+                <span class="fire-icon">&#128293;</span>
+            </h2>
+            <p class="section-description">Handcrafted volcanic heat in every drop</p>
+
+            <div class="products-grid">
+                <!-- Shine The Light -->
+                <div class="product-card" data-heat="3">
+                    <div class="card-smoke"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow"></div>
+                        <img src="images/shine-the-light.png" alt="Shine The Light Hot Sauce" class="product-image">
+                        <div class="smoke-wisps">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Shine The Light</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">A golden blend that illuminates your dishes with bright, tangy heat and a smooth finish.</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </div>
+                        <span class="volcanic-index">Volcanic Index: 3</span>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn">
+                            <span class="buy-icon">&#128293;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Beast -->
+                <div class="product-card" data-heat="6">
+                    <div class="card-smoke"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow intense"></div>
+                        <img src="images/beast.png" alt="Beast Hot Sauce" class="product-image">
+                        <div class="smoke-wisps">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Beast</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">Unleash the beast! A ferocious red sauce with habanero fury and smoky undertones.</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                            </div>
+                        </div>
+                        <span class="volcanic-index extreme">Volcanic Index: 6</span>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn">
+                            <span class="buy-icon">&#128293;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mellow Verde -->
+                <div class="product-card" data-heat="1">
+                    <div class="card-smoke verde"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow verde"></div>
+                        <img src="images/mellow-verde.png" alt="Mellow Verde Hot Sauce" class="product-image">
+                        <div class="smoke-wisps verde">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mellow Verde</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">A refreshing green sauce with tomatillo, lime, and cilantro. Perfect for those who like flavor over fire.</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </div>
+                        <span class="volcanic-index mild">Volcanic Index: 1</span>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn verde">
+                            <span class="buy-icon">&#127798;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ichiban -->
+                <div class="product-card" data-heat="7">
+                    <div class="card-smoke"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow extreme"></div>
+                        <img src="images/ichiban.png" alt="Ichiban Hot Sauce" class="product-image">
+                        <div class="smoke-wisps">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                        <div class="flame-effect"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Ichiban</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">Number one in heat! Japanese-inspired with scorching peppers that demand respect.</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                            </div>
+                        </div>
+                        <span class="volcanic-index extreme">Volcanic Index: 7</span>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn extreme">
+                            <span class="buy-icon">&#128293;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Take The Sauce -->
+                <div class="product-card" data-heat="2">
+                    <div class="card-smoke"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow"></div>
+                        <img src="images/take-the-sauce.png" alt="Take The Sauce" class="product-image">
+                        <div class="smoke-wisps">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Take The Sauce</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">The nation's #1 taste improver! A versatile everyday sauce that elevates any dish.</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </div>
+                        <span class="volcanic-index">Volcanic Index: 2</span>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn">
+                            <span class="buy-icon">&#128293;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonings Section -->
+    <section id="seasonings" class="products-section seasonings-section">
+        <div class="ember-divider"></div>
+        <div class="container">
+            <h2 class="section-title centered">
+                <span class="spice-icon">&#127798;</span>
+                Seasonings & Rubs
+                <span class="spice-icon">&#127798;</span>
+            </h2>
+            <p class="section-description">Explosive flavor for every meal</p>
+
+            <div class="products-grid seasonings-grid">
+                <!-- Tear Gas Hot -->
+                <div class="product-card seasoning" data-heat="5">
+                    <div class="card-smoke"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow"></div>
+                        <img src="images/tear-gas-hot.png" alt="Tear Gas Chili Hot" class="product-image">
+                        <div class="smoke-wisps">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tear Gas Chili (Hot)</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">Warning: May cause tears of joy! Our hottest chili blend for the fearless.</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                            </div>
+                        </div>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn">
+                            <span class="buy-icon">&#127798;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tear Gas Mild -->
+                <div class="product-card seasoning" data-heat="2">
+                    <div class="card-smoke"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow"></div>
+                        <img src="images/tear-gas-mild.png" alt="Tear Gas Chili Mild" class="product-image">
+                        <div class="smoke-wisps">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tear Gas Chili (Mild)</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">All the flavor, gentler heat. Perfect for building your spice tolerance.</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </div>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn">
+                            <span class="buy-icon">&#127798;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Habanero Salt -->
+                <div class="product-card seasoning" data-heat="4">
+                    <div class="card-smoke"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow"></div>
+                        <img src="images/habanero-salt.png" alt="Habanero Salt" class="product-image">
+                        <div class="smoke-wisps">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Habanero Salt</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">Premium sea salt infused with habanero heat. Finish any dish with a fiery flourish.</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </div>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn">
+                            <span class="buy-icon">&#127798;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tear Gas Cajun -->
+                <div class="product-card seasoning" data-heat="4">
+                    <div class="card-smoke"></div>
+                    <div class="product-image-container">
+                        <div class="lava-glow"></div>
+                        <img src="images/tear-gas-cajun.png" alt="Tear Gas Cajun" class="product-image">
+                        <div class="smoke-wisps">
+                            <div class="wisp wisp-1"></div>
+                            <div class="wisp wisp-2"></div>
+                            <div class="wisp wisp-3"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tear Gas Cajun</h3>
+                        <span class="product-price">$9.99</span>
+                        <p class="product-description">Bayou heat meets volcano fire. A bold Cajun blend that'll make you holler!</p>
+                        <div class="heat-indicator">
+                            <span class="heat-label">Heat Level:</span>
+                            <div class="heat-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </div>
+                        <a href="https://cash.app/$JTHotSauce" target="_blank" rel="noopener noreferrer" class="buy-btn">
+                            <span class="buy-icon">&#127798;</span>
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Social Section -->
+    <section id="contact" class="contact-section">
+        <div class="lava-border-top"></div>
+        <div class="container">
+            <h2 class="section-title centered">
+                Get In Touch
+            </h2>
+            <p class="section-description">Join our volcanic community</p>
+
+            <div class="contact-content">
+                <div class="social-links">
+                    <a href="https://www.instagram.com/johnandterryspiceoflife?igsh=MWRwZW15bmVib3o0bw==" target="_blank" rel="noopener noreferrer" class="social-link instagram">
+                        <div class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </div>
+                        <span class="social-text">Follow us on Instagram</span>
+                        <span class="social-handle">@johnandterryspiceoflife</span>
+                    </a>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">&#128293;</div>
+                        <h3>Wholesale Inquiries</h3>
+                        <p>Interested in carrying our products? Get in touch!</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">&#127798;</div>
+                        <h3>Custom Orders</h3>
+                        <p>Looking for something special? We can create custom blends.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-lava"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="John & Terry's Volcano Sauce">
+                </div>
+                <div class="footer-text">
+                    <p class="tagline">Ignite Your Taste Buds</p>
+                    <p class="copyright">&copy; 2024 John & Terry's Spice of Life. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/johnandterryspiceoflife?igsh=MWRwZW15bmVib3o0bw==" target="_blank" rel="noopener noreferrer" class="footer-social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
